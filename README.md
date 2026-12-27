@@ -1,5 +1,5 @@
 # 💫 About Me:
--🔭 I'm currently working on **AWS and DevOps projects: a serverless to-do app, a CI/CD pipeline and Terraform automation**<br>- 👯 I'm looking to collaborate on **beginner-friendly open-source DevOps and cloud projects**<br>- 🤝 I'm looking for help with **Kubernetes troubleshooting and real-world deployments**<br>- 🌱 I'm currently learning **Kubernetes**<br>- 💬 Ask me about **AWS, Docker, Linux and CI/CD**<br>- ⚡ Fun fact: **I can push code and let a pipeline deploy it for me**
+-🔭 I'm currently working on **AWS and DevOps projects: a serverless web app, a CI/CD pipeline and Terraform automation**<br>- 👯 I'm looking to collaborate on **beginner-friendly open-source DevOps and cloud projects**<br>- 🤝 I'm looking for help with **Kubernetes troubleshooting and real-world deployments**<br>- 🌱 I'm currently learning **Kubernetes**<br>- 💬 Ask me about **AWS, Docker, Linux and CI/CD**<br>- ⚡ Fun fact: **I can push code and let a pipeline deploy it for me**
 
 
 ## 🌐 Socials:
@@ -19,6 +19,5 @@
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 ---
-[![](https://komarev.com/ghpvc/?username=riteshP777&icon=2&color=1)](https://visitcount.itsvg.in)
+![Visitor's](https://komarev.com/ghpvc/?username=riteshP777&style=for-the-badge&color=orange)       
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
